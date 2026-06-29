@@ -21,3 +21,22 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Added by Company AI — keep dependency/build artifacts out of commits
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+coverage/
+.cache/
+*.log
+.env
+.env.*.local
+__pycache__/
+.venv/
+venv/
+target/
+vendor/
